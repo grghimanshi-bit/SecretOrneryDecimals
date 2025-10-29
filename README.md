@@ -85,16 +85,31 @@ cd emotionally-adaptive-chatbot
 ```
 
 ### Step 2: Install Dependencies
-The required packages are already configured in this Replit environment:
+
+**Required packages:**
 - `streamlit` - Web framework
 - `torch` - PyTorch for deep learning
 - `transformers` - Hugging Face transformers library
 - `pandas` - Data manipulation
 
-If running locally, install with:
+**Installation:**
+
+If you're on Replit or need manual installation:
+```bash
+python -m pip install torch transformers pandas
+```
+
+If running locally with pip:
 ```bash
 pip install streamlit torch transformers pandas
 ```
+
+**Using the installation script:**
+```bash
+python install_models.py
+```
+
+For detailed setup instructions, see [SETUP_INSTRUCTIONS.md](SETUP_INSTRUCTIONS.md)
 
 ### Step 3: First Run
 On first run, the models will automatically download from Hugging Face (approximately 500MB total). This happens only once:

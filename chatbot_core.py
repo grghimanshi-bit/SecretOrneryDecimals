@@ -24,7 +24,9 @@ class EmotionalChatbot:
         if MODELS_AVAILABLE:
             self._load_models()
         else:
-            print("Models cannot be loaded. Please install required packages.")
+            print("⚠️  Running in Demo/Fallback Mode")
+            print("AI models not available - using keyword-based emotion detection and pre-written stories.")
+            print("For full AI functionality, install: pip install torch transformers")
     
     def _load_models(self):
         try:
@@ -61,7 +63,7 @@ class EmotionalChatbot:
     
     def detect_emotion(self, text: str) -> str:
         if not self.emotion_classifier:
-            return "neutral"
+            return self._detect_emotion_fallback(text)
         
         try:
             result = self.emotion_classifier(text)[0]
@@ -69,11 +71,42 @@ class EmotionalChatbot:
             return emotion
         except Exception as e:
             print(f"Error detecting emotion: {e}")
-            return "neutral"
+            return self._detect_emotion_fallback(text)
+    
+    def _detect_emotion_fallback(self, text: str) -> str:
+        """Keyword-based emotion detection when AI models aren't available."""
+        text_lower = text.lower()
+        
+        emotion_keywords = {
+            "joy": ["happy", "joy", "excited", "great", "wonderful", "amazing", "love", "awesome", 
+                   "fantastic", "celebrate", "glad", "delighted", "cheerful", "pleased", "thrilled"],
+            "sadness": ["sad", "unhappy", "depressed", "lonely", "miserable", "down", "blue", 
+                       "heartbroken", "crying", "tears", "grief", "sorrow", "melancholy"],
+            "anger": ["angry", "mad", "furious", "annoyed", "irritated", "frustrated", "rage", 
+                     "hate", "disgusted", "outraged", "livid", "bitter"],
+            "fear": ["scared", "afraid", "terrified", "anxious", "worried", "nervous", "panic", 
+                    "frightened", "fearful", "uneasy", "stress", "dread"],
+            "love": ["love", "adore", "cherish", "affection", "care", "fond", "romantic", 
+                    "beloved", "treasure", "appreciate"],
+            "surprise": ["surprise", "shocked", "amazed", "astonished", "unexpected", "wow", 
+                        "incredible", "unbelievable", "stunned"]
+        }
+        
+        emotion_scores = {}
+        for emotion, keywords in emotion_keywords.items():
+            score = sum(1 for keyword in keywords if keyword in text_lower)
+            if score > 0:
+                emotion_scores[emotion] = score
+        
+        if emotion_scores:
+            detected_emotion = max(emotion_scores, key=emotion_scores.get)
+            return detected_emotion
+        
+        return "neutral"
     
     def generate_story(self, emotion: str, user_input: str) -> str:
         if not self.story_generator:
-            return "I'm here to listen. Your feelings matter."
+            return self._get_fallback_story(emotion)
         
         emotion_prompts = {
             "joy": "Write a cheerful short story about finding happiness in small moments:",

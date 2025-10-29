@@ -5,13 +5,12 @@ description = "Add your description here"
 requires-python = ">=3.11,<3.12"
 dependencies = [
     "streamlit>=1.50.0",
-    "transformers",
-    "torch",
     "pandas>=2.0.0",
+    "torch",
+    "transformers",
 ]
 
 [[tool.uv.index]]
-explicit = true
 name = "pytorch-cpu"
 url = "https://download.pytorch.org/whl/cpu"
 
@@ -1058,7 +1057,6 @@ trainer = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
 transformer-engine = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
 transformer-lens = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
 transformer-smaller-training-vocab = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
-transformers = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
 transformers-domain-adaptation = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
 transfusion-pytorch = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
 transparent-background = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
@@ -1131,3 +1129,4 @@ yta-general-utils = [{ index = "pytorch-cpu", marker = "platform_system == 'Linu
 zensvi = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
 zetascale = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
 zuko = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]
+transformers = [{ index = "pytorch-cpu", marker = "platform_system == 'Linux'" }]

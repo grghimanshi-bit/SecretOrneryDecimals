@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "user_input": "I'm feeling bad today",
+    "detected_emotion": "neutral",
+    "bot_story": "I'm here to listen. Your feelings matter.",
+    "timestamp": "2025-10-29T13:45:13.258695"
+  },
+  {
+    "user_input": "I'm feeling happy",
+    "detected_emotion": "neutral",
+    "bot_story": "I'm here to listen. Your feelings matter.",
+    "timestamp": "2025-10-29T13:46:42.782062"
+  },
+  {
+    "user_input": "hello",
+    "detected_emotion": "neutral",
+    "bot_story": "I'm here to listen. Your feelings matter.",
+    "timestamp": "2025-10-29T13:56:10.522869"
+  },
+  {
+    "user_input": "how're you?\n\n",
+    "detected_emotion": "neutral",
+    "bot_story": "I'm here to listen. Your feelings matter.",
+    "timestamp": "2025-10-29T13:56:54.618857"
+  }
+]
