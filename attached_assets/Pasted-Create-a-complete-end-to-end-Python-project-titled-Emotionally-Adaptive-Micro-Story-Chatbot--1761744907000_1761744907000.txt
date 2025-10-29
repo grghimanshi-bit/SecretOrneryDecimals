@@ -1,0 +1,111 @@
+Create a complete end-to-end Python project titled     Emotionally Adaptive Micro-Story Chatbot     for an MTech Computer Science project.
+
+ 
+🎯 PROJECT GOAL
+ 
+Build a creative chatbot that detects the emotional tone of a user’s text (happy, sad, angry, etc.) and replies with a short, mood-aligned micro-story (50–100 words). The goal is to show how emotional intelligence + generative creativity can improve user mood and engagement.
+
+ 
+💻 TECHNICAL REQUIREMENTS
+ 
+
+1.     Frontend (Web UI):    
+   - Use     Streamlit     for a clean, modern, chat-style interface.
+   - Include:
+       • Title: “Emotionally Adaptive Micro-Story Chatbot”  
+       • A short description at the top.  
+       • Chat area with alternating user/bot message bubbles.  
+       • A text input box for the user and a “Send” button.  
+       • Display the detected emotion under the bot’s reply (e.g., “Detected emotion: Sad”).  
+   - Make UI minimal and suitable for academic presentation.
+
+And also ui is web accessible for blind 
+
+2.     Backend (Logic):    
+   - Use Hugging Face models:
+       • `distilbert-base-uncased-emotion` for emotion detection.  
+       • `gpt2` or `t5-small` for story generation.  
+   - Workflow:
+       a. Detect emotion from user input.  
+       b. Generate a short creative story (under 100 words) matching that emotion.  
+       c. Display both story + detected emotion in the Streamlit UI.
+   - Example prompts for generation:
+       • “Write a 3-line comforting story for someone who feels sad.”  
+       • “Write a cheerful short story for someone who feels happy.”
+
+3.     Memory System:    
+   - Create a local file `chat_memory.json`.
+   - Store each interaction with fields:
+       {
+         "user_input": "...",
+         "detected_emotion": "...",
+         "bot_story": "...",
+         "timestamp": "..."
+       }
+   - On startup, if the file exists and contains data, greet the user with:
+       “Welcome back! Last time you were feeling {{previous_emotion}}. How are you today?”
+
+4.     File Structure to Generate:    
+   - `main.py` → complete Streamlit chatbot code (imports, model loading, UI, logic, memory handling).  
+   - `chat_memory.json` → initialized as an empty list `[]`.  
+   - `requirements.txt` → must include:
+       ```
+       streamlit
+       torch
+       transformers
+       pandas
+       ```
+   - `README.md` → detailed documentation (see next section).
+
+ 
+📘 README.md CONTENT
+ 
+Include these sections clearly in the README:
+
+1.     Project Overview:      
+   Explain that this chatbot combines NLP, emotional AI, and generative storytelling to detect user emotion and respond with creative micro-stories. Highlight that it’s lightweight, original, and suitable for an MTech-level research project.
+
+2.     Features:      
+   - Emotion detection using `distilbert-base-uncased-emotion`.  
+   - Short AI-generated stories for mood reflection.  
+   - Local memory stored in `chat_memory.json`.  
+   - Simple Streamlit chat UI.  
+   - Runs easily on CPU (no GPU required).
+
+3.     Installation & Usage:     
+
+
+Mention that models download automatically on first run.
+
+4.     Project Architecture:      
+User Input → Emotion Detection → Story Generation → Display Response → Memory Update.
+
+5.     Sample Input/Output Example:      
+-     User:     “I’m feeling lonely today.”  
+-     Bot:     “Here’s a tiny story — a little moon drifted through dark skies until it found stars to talk to. Even silence can sparkle sometimes.”  
+-     Detected Emotion:     Sad  
+
+6.     Author Section:      
+“Developed by [HIMANSHI], MTech (Computer Science).”
+
+ 
+⚙️ CODE REQUIREMENTS
+ 
+- Automatically download models if not available.
+- Cache models locally.
+- Handle missing internet or model errors gracefully.
+- Keep all responses under 20 -50 words.
+- Ensure the chatbot runs fully by executing.
+
+✅ FINAL OUTPUT EXPECTATION
+ 
+Replit AI should generate:
+1. `main.py` — full working Streamlit chatbot code.  
+2. `chat_memory.json` — initialized empty file.  
+3. `requirements.txt` — dependency list.  
+4. `README.md` — complete academic-style documentation.
+
+Ensure the app works end-to-end on a normal laptop with no GPU. Without anh error 
+
+
+Make this project completely accurate and dully runable if u think to complete this project  u want to add few things from ur side u can do EDIT.
