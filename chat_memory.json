@@ -106,5 +106,33 @@
     "detected_emotion": "joy",
     "bot_story": "It was my turn to look up my computer screen and the picture was there.  I'm reading a book, watching TV.  I want to go and buy a new laptop.",
     "timestamp": "2025-10-31T10:52:02.737380"
+  },
+  {
+    "user_input": "mai bahut khush hu!",
+    "detected_emotion": "joy",
+    "detected_language": "hinglish",
+    "bot_story": "\"jisa dina Apa eka sukhada laghu kahAnI likhate haiM, vaha vaha dina hai jisakA Apa iMtajAra kara rahe the|\" - da nyUyaॉrka TAimsa\n\n\"jaba Apa eka sukhada laghu kahAnI likhate haiM, to yaha vaha dina hai jisakA Apa iMtajAra kara rahe the|\" - da|",
+    "timestamp": "2025-11-02T18:51:18.385738"
+  },
+  {
+    "user_input": "मैं बहुत खुश हूँ।",
+    "detected_emotion": "joy",
+    "detected_language": "hi",
+    "bot_story": "यह एक मज़ेदार कहानी है।  यह एक साधारण बच्चे की कहानी है, जिसे तब खुशी मिलती है जब वह कुछ उत्पादक काम करता है।  यह एक ऐसी कहानी है जिसे विभिन्न तरीकों से बताया गया है और इसे एक से अधिक लोगों ने पढ़ा और लिखा है।",
+    "timestamp": "2025-11-02T18:56:08.031993"
+  },
+  {
+    "user_input": "मैं दुखी हूँ।",
+    "detected_emotion": "sadness",
+    "detected_language": "hi",
+    "bot_story": "\"जिस तरह से मैं इसे देखता हूं वह यह है कि जब आप अपने डर से नहीं डर सकते, तो आप अपने डर से भी नहीं डर सकते।\"\n\n\nजिस तरह से मैं इसे देखता हूं, उसके बारे में भी यही कहा जा सकता है: यदि आप इससे निपटने के इच्छुक हैं।",
+    "timestamp": "2025-11-02T18:57:43.765354"
+  },
+  {
+    "user_input": "I'm feeling hungry\n",
+    "detected_emotion": "fear",
+    "detected_language": "en",
+    "bot_story": "\"My friend is the best.  I've never been a fighter, but I know that he's not just a fighter.  He's a warrior.",
+    "timestamp": "2025-11-02T19:00:11.823282"
   }
 ]
