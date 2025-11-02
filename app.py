@@ -2,8 +2,18 @@ import streamlit as st
 from chatbot_core import MultilingualEmotionalChatbot
 from datetime import datetime
 from config import Config
+from logger_config import setup_logging
+import logging
 
 config = Config()
+
+try:
+    setup_logging(log_file="chatbot.log", console_output=False)
+    logger = logging.getLogger(__name__)
+    logger.info("Streamlit application started")
+except Exception as e:
+    print(f"Warning: Could not initialize logging: {e}")
+    logger = logging.getLogger(__name__)
 
 st.set_page_config(
     page_title="Multilingual Emotionally Adaptive Chatbot",
