@@ -1,13 +1,13 @@
 [
   {
     "user_input": "I'm feeling bad today",
-    "detected_emotion": "neutral",
+    "detected_emotion": "sad",
     "bot_story": "I'm here to listen. Your feelings matter.",
     "timestamp": "2025-10-29T13:45:13.258695"
   },
   {
     "user_input": "I'm feeling happy",
-    "detected_emotion": "neutral",
+    "detected_emotion": "happy",
     "bot_story": "I'm here to listen. Your feelings matter.",
     "timestamp": "2025-10-29T13:46:42.782062"
   },
@@ -22,5 +22,89 @@
     "detected_emotion": "neutral",
     "bot_story": "I'm here to listen. Your feelings matter.",
     "timestamp": "2025-10-29T13:56:54.618857"
+  },
+  {
+    "user_input": "python cli_chatbot.py",
+    "detected_emotion": "joy",
+    "bot_story": "The short story was written by a boy who was depressed, and his mother had told him to try to give up his life for a good cause.  The girl he loved most was a young woman who had lost her husband.  Her mother would.",
+    "timestamp": "2025-10-30T12:01:18.082035"
+  },
+  {
+    "user_input": "python cli_chatbot.py",
+    "detected_emotion": "joy",
+    "bot_story": "I know I'm not the only one who finds myself in love with a book. \n\nBut I'm not the only one who finds herself in love with a book.  And I'm not the only one who finds herself in love with.",
+    "timestamp": "2025-10-30T12:01:27.040084"
+  },
+  {
+    "user_input": "streamlit run app.py --server.port 5000",
+    "detected_emotion": "joy",
+    "bot_story": "I have been living in a tiny city for the past two years, a place called New York City, and I've always been drawn to the vibrant city that it offers.  For many years I have been drawn to the vibrant city that I.",
+    "timestamp": "2025-10-30T12:01:47.638083"
+  },
+  {
+    "user_input": "sad",
+    "detected_emotion": "sadness",
+    "bot_story": "\"The story of hope and resilience is one that has been told many times, and I believe it is true.  The story of hope and resilience is one that is in many ways a gift to people, even in this world of poverty. .",
+    "timestamp": "2025-10-30T12:02:14.789631"
+  },
+  {
+    "user_input": "i fail in exam",
+    "detected_emotion": "fear",
+    "bot_story": "I don't know where to begin.  I just know that I was in the wrong place at the wrong time.  The wrong time is when I think I'm going to have to put up with myself.",
+    "timestamp": "2025-10-30T12:02:45.204713"
+  },
+  {
+    "user_input": "python cli_chatbot.pyhappy",
+    "detected_emotion": "anger",
+    "bot_story": "Dear Lord: I have been feeling a bit overwhelmed by the recent news about my husband.  I don't know what the emotional process was like, but I know that I was trying to help him, and that it wasn't easy.  I.",
+    "timestamp": "2025-10-30T12:05:59.005233"
+  },
+  {
+    "user_input": "sad",
+    "detected_emotion": "sadness",
+    "bot_story": "\"In the past year, there have been some of the most devastating moments of the crisis.  In the last month, there has been a lot of anxiety.  The government is now facing criticism for failing to provide adequate food and medicine, for.",
+    "timestamp": "2025-10-30T12:06:24.177429"
+  },
+  {
+    "user_input": "i am lonely rody",
+    "detected_emotion": "sadness",
+    "bot_story": "The life of a brave person, the life of a resilient person, the life of a resilient person, the life of a resilient person. \n\nI'll say it again: The life of a brave person is the life of hope and resilience. .",
+    "timestamp": "2025-10-30T12:08:06.948755"
+  },
+  {
+    "user_input": "i win troffery",
+    "detected_emotion": "joy",
+    "bot_story": "I don't know about you, but I don't really want to be a writer.  And I've got to say, I haven't been able to work on a short story.  I've been working on a lot of stuff.",
+    "timestamp": "2025-10-30T12:08:47.686938"
+  },
+  {
+    "user_input": "i am nervous for the tommorrow presentations",
+    "detected_emotion": "fear",
+    "bot_story": "The first time I saw a young man in the street, I thought he was being scared.  He seemed calm, composed, and even smiling.  I felt like he was in a state of calm.",
+    "timestamp": "2025-10-30T12:09:53.958698"
+  },
+  {
+    "user_input": "I'm feeling lonely\n",
+    "detected_emotion": "sadness",
+    "bot_story": "You are in the right place.  You are in the right place to start. \n\nA common refrain is that we can always change our circumstances.",
+    "timestamp": "2025-10-31T10:45:00.858939"
+  },
+  {
+    "user_input": "I'm feeling happy",
+    "detected_emotion": "joy",
+    "bot_story": "I'm not sure I've ever been happier.  I'm not a happy person. \n\nI don't have a lot of time for writing.",
+    "timestamp": "2025-10-31T10:49:55.710008"
+  },
+  {
+    "user_input": "I'm feeling bad\n",
+    "detected_emotion": "sadness",
+    "bot_story": "This isn't a tale of hope and hope's brokenness.  It's a tale of hope and hope's resilience. \n\nThere's no reason why I should never be a hopeful person.",
+    "timestamp": "2025-10-31T10:50:50.961595"
+  },
+  {
+    "user_input": "I'm feeling so exsosted\n",
+    "detected_emotion": "joy",
+    "bot_story": "It was my turn to look up my computer screen and the picture was there.  I'm reading a book, watching TV.  I want to go and buy a new laptop.",
+    "timestamp": "2025-10-31T10:52:02.737380"
   }
 ]
